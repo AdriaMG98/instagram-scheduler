@@ -1,0 +1,15 @@
+{
+  "name": "instagram-scheduler",
+  "version": "1.0.0",
+  "description": "Schedule and publish Instagram reels, images and carousels from an AI agent through the official Graph API. CLI and MCP server, no dependencies, dry run by default.",
+  "license": "MIT",
+  "author": "Adrià Martínez",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18.19" },
+  "bin": { "igs": "bin/igs.mjs", "igs-mcp": "bin/igs-mcp.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "bash demo/demo.sh"
+  }
+}
